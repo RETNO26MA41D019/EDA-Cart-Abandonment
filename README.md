@@ -1,4 +1,4 @@
-# 🛒 SISTEM DETEKSI DINI PENGABAIAN KERANJANG BELANJA (E-COMMERCE CART ABANDONMENT) BERBASIS XGBOSST DAN EXPLAINABLE AI (SHAP) MENGGUNAKAN ANALISIS PERILAKU SESI PENGUNJUNG*)
+# 🛒 SISTEM DETEKSI DINI PENGABAIAN KERANJANG BELANJA (E-COMMERCE CART ABANDONMENT) BERBASIS XGBOSST DAN EXPLAINABLE AI (SHAP) MENGGUNAKAN ANALISIS PERILAKU SESI PENGUNJUNG)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RETNO26MA41D019/EDA-Cart-Abandonment/blob/main/Deteksi%20(Cart_Abandonment)_.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
